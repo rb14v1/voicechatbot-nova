@@ -1,0 +1,13 @@
+$payload = @'
+{
+  "requestContext": {
+    "routeKey": "message",
+    "connectionId": "TEST-CONN-1",
+    "domainName": "9zp3tsenml.execute-api.us-east-1.amazonaws.com",
+    "stage": "dev"
+  },
+  "body": "{\"action\":\"personal\",\"user_email\":\"ALL\",\"requestId\":\"direct-test-1\"}"
+}
+'@
+
+Set-Content -Path payload.json -Value $payload -Encoding utf8
